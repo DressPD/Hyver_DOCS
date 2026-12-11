@@ -2,8 +2,22 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <base href="/">
+  <script>
+    // Old links looked like /#/ai/mcp; pages now live at /ai/mcp.
+    if (location.hash.indexOf('#/') === 0) { history.replaceState(null, '', location.hash.slice(1)); }
+  </script>
+  <!--seo:start-->
   <title>Hyver Docs</title>
   <meta name="description" content="Hyver User Guide — Chat with AI, manage your knowledge base, create skills, and track tasks">
+  <link rel="canonical" href="https://docs.hyver.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hyver Docs">
+  <meta property="og:title" content="Hyver Docs">
+  <meta property="og:description" content="Hyver User Guide — Chat with AI, manage your knowledge base, create skills, and track tasks">
+  <meta property="og:url" content="https://docs.hyver.app/">
+  <meta name="twitter:card" content="summary">
+  <!--seo:end-->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#00b7a8">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
@@ -328,7 +342,120 @@
   </style>
 </head>
 <body>
-  <div id="app">Loading...</div>
+  <div id="app"><!--prerender:start-->
+<nav aria-label="Documentation"><ul>
+<li><a href="/">Home</a></li>
+<li>Getting Started<ul>
+<li><a href="/getting-started/overview">Overview</a></li>
+<li><a href="/getting-started/signup">Create Account</a></li>
+<li><a href="/getting-started/login">Sign In</a></li>
+<li><a href="/getting-started/first-steps">First Steps</a></li>
+</ul>
+</li>
+<li>Chat<ul>
+<li><a href="/chat/overview">Overview</a></li>
+<li><a href="/chat/messages">Sending Messages</a></li>
+<li><a href="/chat/attachments">Attachments</a></li>
+<li><a href="/chat/files-panel">Files &amp; Skills Panel</a></li>
+<li><a href="/chat/approvals">Tool Approvals</a></li>
+<li><a href="/chat/settings">Chat Settings</a></li>
+<li><a href="/chat/activity">Activity Pane</a></li>
+</ul>
+</li>
+<li>Skills<ul>
+<li><a href="/skills/overview">Overview</a></li>
+<li><a href="/skills/browse">Find &amp; Use Skills</a></li>
+<li><a href="/skills/create">Create a Skill</a></li>
+</ul>
+</li>
+<li>Tasks<ul>
+<li><a href="/tasks/overview">Overview</a></li>
+<li><a href="/tasks/status">Task Status</a></li>
+<li><a href="/tasks/manage">Managing Tasks</a></li>
+</ul>
+</li>
+<li>Integrations<ul>
+<li><a href="/integrations/overview">Overview</a></li>
+</ul>
+</li>
+<li>Notifications<ul>
+<li><a href="/notifications/overview">Overview</a></li>
+<li><a href="/notifications/settings">Notification Settings</a></li>
+</ul>
+</li>
+<li>Settings<ul>
+<li><a href="/settings/profile">Profile &amp; Account</a></li>
+<li><a href="/settings/appearance">Theme &amp; Language</a></li>
+<li><a href="/settings/privacy">Data &amp; Privacy</a></li>
+</ul>
+</li>
+<li>Subscriptions<ul>
+<li><a href="/subscriptions/plans">Plans</a></li>
+<li><a href="/subscriptions/credits">Credits</a></li>
+<li><a href="/subscriptions/billing">Billing</a></li>
+</ul>
+</li>
+</ul>
+</nav>
+<main><article class="markdown-section" id="main">
+<h1 id="hyver-user-manual">Hyver User Manual</h1>
+<p>Welcome to Hyver — your AI workspace. Chat with AI, run reusable skills, connect your tools, keep your files at hand, and track every job in one place.</p>
+<h2 id="where-to-start">Where to Start</h2>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/getting-started/overview">Getting Started</a></td>
+<td>Create an account, sign in, and take your first steps</td>
+</tr>
+<tr>
+<td><a href="/chat/overview">Chat</a></td>
+<td>Messages, attachments, the Files &amp; Skills panel, tool approvals, and the Activity pane</td>
+</tr>
+<tr>
+<td><a href="/skills/overview">Skills</a></td>
+<td>Reusable prompt templates you launch with <code>/skill/</code></td>
+</tr>
+<tr>
+<td><a href="/tasks/overview">Tasks</a></td>
+<td>Launch, schedule, approve, and monitor jobs on the Autopilot page</td>
+</tr>
+<tr>
+<td><a href="/integrations/overview">Integrations</a></td>
+<td>Connect tools, Telegram, and Slack</td>
+</tr>
+<tr>
+<td><a href="/notifications/overview">Notifications</a></td>
+<td>Stay on top of finished jobs and approvals</td>
+</tr>
+<tr>
+<td><a href="/settings/profile">Settings</a></td>
+<td>Profile, theme, language, integrations, and your data &amp; privacy controls</td>
+</tr>
+<tr>
+<td><a href="/subscriptions/plans">Subscriptions</a></td>
+<td>Plans, credits, and billing</td>
+</tr>
+</tbody></table>
+<h2 id="what-you-can-do">What You Can Do</h2>
+<ul>
+<li><strong>Chat with AI</strong> and watch its reasoning and tool use live</li>
+<li><strong>Attach images</strong> and keep <strong>files</strong> alongside your conversations</li>
+<li><strong>Save skills</strong> — reusable prompts — and launch them from any chat</li>
+<li><strong>Approve actions</strong> before the AI runs a tool, once, for a session, or always</li>
+<li><strong>Automate</strong> recurring work and follow it from one Tasks feed</li>
+<li><strong>Connect tools</strong> such as Gmail and GitHub, and reach Hyver from Telegram or Slack</li>
+</ul>
+<h2 id="navigation">Navigation</h2>
+<p>The left sidebar has <strong>Chat</strong> and <strong>Tasks</strong>; administrators also see <strong>Tools</strong>. Your account menu (bottom of the sidebar) opens <strong>Settings</strong>, <strong>Notifications</strong>, and <strong>Subscriptions</strong>. Past chats are under <strong>Recent chats</strong>, with a <strong>View all conversations</strong> link.</p>
+<h2 id="need-help">Need Help?</h2>
+<p>Email <a href="mailto:support@hyver.app">support@hyver.app</a>.</p>
+</article></main>
+<!--prerender:end--></div>
   
   <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
     <span class="icon-sun">☀️</span>
@@ -351,6 +478,17 @@
     setTheme(getTheme());
     
     window.$docsify = {
+      routerMode: 'history',
+      alias: { '/.*/_sidebar.md': '/_sidebar.md' },
+      plugins: [function (hook) {
+        // Docsify names the tab after the active sidebar link; use "Page | Site" like the static pages do.
+        hook.doneEach(function () {
+          var site = document.querySelector('meta[property="og:site_name"]');
+          var h1 = document.querySelector('.markdown-section h1');
+          var name = site ? site.getAttribute('content') : document.title;
+          document.title = (location.pathname === '/' || !h1) ? name : h1.textContent + ' | ' + name;
+        });
+      }],
       name: '<img src="assets/logo.svg" alt="Hyver">Hyver',
       loadSidebar: true,
       subMaxLevel: 3,
