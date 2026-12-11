@@ -1,0 +1,55 @@
+# Hyver Docs
+
+> Hyver User Guide — Chat with AI, manage your knowledge base, create skills, and track tasks
+
+- [Home](https://docs.hyver.app/): Welcome to Hyver — your AI workspace. Chat with AI, run reusable skills, connect your tools, keep your files at hand, and track every job in one place.
+
+## Getting Started
+
+- [Overview](https://docs.hyver.app/getting-started/overview): Welcome to Hyver! This guide will help you get up and running quickly.
+- [Create Account](https://docs.hyver.app/getting-started/signup): The form shows a live strength meter and ticks off each requirement as you type.
+- [Sign In](https://docs.hyver.app/getting-started/login): Hyver remembers your session automatically. If you close your browser and return later, you'll usually stay signed in.
+- [First Steps](https://docs.hyver.app/getting-started/first-steps): After signing in, you'll land in the Chat workspace. Here's how to get started.
+
+## Chat
+
+- [Overview](https://docs.hyver.app/chat/overview): Chat is the heart of Hyver — your workspace for interacting with AI.
+- [Sending Messages](https://docs.hyver.app/chat/messages): The AI begins responding immediately and streams the reply in real time.
+- [Attachments](https://docs.hyver.app/chat/attachments): A chat can have up to 5 session files at a time, and you need to have started a chat before uploading. If an upload is rejected, the message tells you...
+- [Files & Skills Panel](https://docs.hyver.app/chat/files-panel): The Files & Skills panel sits beside your chat and keeps your documents and reusable prompts one click away. It replaces the old standalone Files page...
+- [Tool Approvals](https://docs.hyver.app/chat/approvals): Before the AI runs a tool that could change something, Hyver can stop and ask you first. This replaces the old Human control toggle: you decide per...
+- [Chat Settings](https://docs.hyver.app/chat/settings): Customize each conversation from the Chat settings popover.
+- [Activity Pane](https://docs.hyver.app/chat/activity): The Activity Pane shows real-time insight into what the AI is doing during complex operations.
+
+## Skills
+
+- [Overview](https://docs.hyver.app/skills/overview): Skills are reusable prompt templates that let you launch proven workflows instantly.
+- [Find & Use Skills](https://docs.hyver.app/skills/browse): Skills live in two places: the Skills tab of the Files & Skills panel, and the /skill/ search in chat.
+- [Create a Skill](https://docs.hyver.app/skills/create): Build a reusable prompt template for work you do often.
+
+## Tasks
+
+- [Overview](https://docs.hyver.app/tasks/overview): The Tasks page — Autopilot — is where you hand work to Hyver: launch it now or on a schedule, then approve and track everything from a single feed.
+- [Task Status](https://docs.hyver.app/tasks/status): Every task falls into one of these states, shown as tiles at the top of the Tasks page and as sections in the feed.
+- [Managing Tasks](https://docs.hyver.app/tasks/manage): Run, retry, schedule, and clean up your tasks from the Tasks feed.
+
+## Integrations
+
+- [Overview](https://docs.hyver.app/integrations/overview): Hyver connects to external services in two places: tools you connect from chat, and messaging integrations (Telegram and Slack) you set up in Settings.
+
+## Notifications
+
+- [Overview](https://docs.hyver.app/notifications/overview): Stay informed about important events in Hyver.
+- [Notification Settings](https://docs.hyver.app/notifications/settings): Choose which notifications you receive.
+
+## Settings
+
+- [Profile & Account](https://docs.hyver.app/settings/profile): Manage your account information from the Settings page.
+- [Theme & Language](https://docs.hyver.app/settings/appearance): Adjust Hyver's appearance and language from Settings → Website Settings.
+- [Data & Privacy](https://docs.hyver.app/settings/privacy): Control your cookies and your data from Settings → Data & Privacy.
+
+## Subscriptions
+
+- [Plans](https://docs.hyver.app/subscriptions/plans): Choose the right plan for your usage.
+- [Credits](https://docs.hyver.app/subscriptions/credits): Costs vary by model — more capable models use more actions than faster ones.
+- [Billing](https://docs.hyver.app/subscriptions/billing): Hyver uses Stripe for payments and invoices.

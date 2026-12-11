@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.hyver.app/</loc></url>
+  <url><loc>https://docs.hyver.app/chat/activity</loc></url>
+  <url><loc>https://docs.hyver.app/chat/approvals</loc></url>
+  <url><loc>https://docs.hyver.app/chat/attachments</loc></url>
+  <url><loc>https://docs.hyver.app/chat/files-panel</loc></url>
+  <url><loc>https://docs.hyver.app/chat/messages</loc></url>
+  <url><loc>https://docs.hyver.app/chat/overview</loc></url>
+  <url><loc>https://docs.hyver.app/chat/settings</loc></url>
+  <url><loc>https://docs.hyver.app/getting-started/first-steps</loc></url>
+  <url><loc>https://docs.hyver.app/getting-started/login</loc></url>
+  <url><loc>https://docs.hyver.app/getting-started/overview</loc></url>
+  <url><loc>https://docs.hyver.app/getting-started/signup</loc></url>
+  <url><loc>https://docs.hyver.app/integrations/overview</loc></url>
+  <url><loc>https://docs.hyver.app/notifications/overview</loc></url>
+  <url><loc>https://docs.hyver.app/notifications/settings</loc></url>
+  <url><loc>https://docs.hyver.app/settings/appearance</loc></url>
+  <url><loc>https://docs.hyver.app/settings/privacy</loc></url>
+  <url><loc>https://docs.hyver.app/settings/profile</loc></url>
+  <url><loc>https://docs.hyver.app/skills/browse</loc></url>
+  <url><loc>https://docs.hyver.app/skills/create</loc></url>
+  <url><loc>https://docs.hyver.app/skills/overview</loc></url>
+  <url><loc>https://docs.hyver.app/subscriptions/billing</loc></url>
+  <url><loc>https://docs.hyver.app/subscriptions/credits</loc></url>
+  <url><loc>https://docs.hyver.app/subscriptions/plans</loc></url>
+  <url><loc>https://docs.hyver.app/tasks/manage</loc></url>
+  <url><loc>https://docs.hyver.app/tasks/overview</loc></url>
+  <url><loc>https://docs.hyver.app/tasks/status</loc></url>
+</urlset>
